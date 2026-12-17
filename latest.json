@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2",
-  "build": 8,
-  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.2/Scanit-0.1.2.zip",
-  "ed25519Signature": "WQxjbljTAOix8dYJoYkxvJXwBePyXBmI1DH2XyWEjPGmHDKJnr1AjwZisyAft5slmvehoR6wqPo+Ra0adG4DBQ==",
-  "sha256": "50cdd8c1c4cd22bd690aaef007ceceefcd7fec9944f5a144852459c4f7404203",
+  "version": "0.1.3",
+  "build": 9,
+  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.3/Scanit-0.1.3.zip",
+  "ed25519Signature": "KWfcT3BYvxnS0U3cOXIFuWCUDaKKg4rMKFyzQ2OKGKhlRIdQ07ZIqYrdJXe2+POPlDthbxQtKmNHb7WM4Z/6CQ==",
+  "sha256": "c09e6e482857896505a56002c3ef254c25ab0a22dae8207ba91f3579c65f6f0e",
   "minMacOS": "26.0",
-  "notes": "Quiet toolbar and instant update feed"
+  "notes": "Slim bottom status bar and rock-solid filter pill"
 }
