@@ -1,9 +1,9 @@
 {
-  "version": "0.1.1",
-  "build": 7,
-  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.1/Scanit-0.1.1.zip",
-  "ed25519Signature": "i/OhRI+uaUcpt8lnR4WA+9wRAiIIiasgOcSjZn5NDbysHJmCydvv2/1Rikg2wxoJWTdo/+hUWmnsz3N3eakRCQ==",
-  "sha256": "78900b12257c05f4c883c5a2ba44a6d96a957d5cc90e1cece4601f17868a770e",
+  "version": "0.1.2",
+  "build": 8,
+  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.2/Scanit-0.1.2.zip",
+  "ed25519Signature": "WQxjbljTAOix8dYJoYkxvJXwBePyXBmI1DH2XyWEjPGmHDKJnr1AjwZisyAft5slmvehoR6wqPo+Ra0adG4DBQ==",
+  "sha256": "50cdd8c1c4cd22bd690aaef007ceceefcd7fec9944f5a144852459c4f7404203",
   "minMacOS": "26.0",
-  "notes": "Show feedback on manual update check and add Later button"
+  "notes": "Quiet toolbar and instant update feed"
 }
