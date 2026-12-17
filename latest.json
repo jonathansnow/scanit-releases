@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "build": 6,
+  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.0/Scanit-0.1.0.zip",
+  "ed25519Signature": "1ptHZPi/cFL2/C07+K2NA4WjK3Z2nswS0zGC3+nxF1fdPPaKcTZTPVLRfSt8D+XZgwuY0/4odjVhsqelRvigAA==",
+  "sha256": "4405f4f7172817433cb3fec311fb161b882efa37f008966088af6a80a7db9233",
+  "minMacOS": "26.0",
+  "notes": "Initial release"
+}
