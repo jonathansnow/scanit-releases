@@ -1,9 +1,10 @@
 {
-  "version": "0.1.3",
-  "build": 9,
-  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.3/Scanit-0.1.3.zip",
-  "ed25519Signature": "KWfcT3BYvxnS0U3cOXIFuWCUDaKKg4rMKFyzQ2OKGKhlRIdQ07ZIqYrdJXe2+POPlDthbxQtKmNHb7WM4Z/6CQ==",
-  "sha256": "c09e6e482857896505a56002c3ef254c25ab0a22dae8207ba91f3579c65f6f0e",
+  "version": "0.1.4",
+  "build": 11,
+  "downloadURL": "https://github.com/jonathansnow/scanit-releases/releases/download/v0.1.4/Scanit-0.1.4.zip",
+  "ed25519Signature": "dZ1Mj4fRWt7SJre6fxBjLWXoYsJ4kirWGAkgHrROvEbh2S14wWnkkp5EksB+9YpydeAhCVM+zuvtIHkTA9o7Aw==",
+  "sha256": "fd526ef01f778f08f8878889e258ef306518de89e12b0debf8ec5bc516cd0055",
   "minMacOS": "26.0",
-  "notes": "Slim bottom status bar and rock-solid filter pill"
+  "notes": "Automatic sleep/wake USB recovery so the ES-50 reconnects seamlessly after Mac sleep.",
+  "changelog": "- Automatic sleep/wake USB recovery so the ES-50 reconnects seamlessly after Mac sleep.\n- Added in-app Release Notes viewer (Scanit \u2192 Release Notes\u2026, update banner, and Settings \u2192 Updates).\n- Added menu bar update indicator and Check for Updates item.\n- Added optional \"Clear stack after saving\" setting and Undo (\u2318Z) for delete, clear, rotate, reorder, and filter edits.\n- Hardened updater (HTTPS-only, min macOS check, ephemeral session, automatic temp cleanup), USB interrupt teardown safety, atomic PDF writes, filename sanitization, and async edit revision guards.\n- Removed legacy Image Capture / EpsonButtonBridge fallback to keep Scanit 100% driverless Direct USB."
 }
