@@ -1,10 +1,10 @@
 {
-  "version": "0.1.6",
-  "build": 31,
-  "downloadURL": "https://github.com/jonathansnow/appit-releases/releases/download/scanit-v0.1.6/Scanit-0.1.6.zip",
-  "ed25519Signature": "TxYObRM3sGhI3xPQkZaYkp6gi1nFwk0LbmEamSd4Fd7UVKXDPlhHCe5YNfQx5M8QVSAXJacy91CoiNlLa2bWDg==",
-  "sha256": "ecd9ba2191dbc72893a588d8896fceb5caf14d555c60dd103330137fe502fa70",
+  "version": "0.1.7",
+  "build": 34,
+  "downloadURL": "https://github.com/jonathansnow/appit-releases/releases/download/scanit-v0.1.7/Scanit-0.1.7.zip",
+  "ed25519Signature": "CAci24pTyVQwSF5kkQBqtjF/NAy4R8mF022NznJxYRKhbU7+QkA3vIvcb1zOND6ev/wsyKxUodfRM24KWYFPDg==",
+  "sha256": "2211bb95a85c3874274893c11977bc32d5021072734655bdb4cf76925805766d",
   "minMacOS": "26.0",
-  "notes": "Cut Scanit's binary size by ~60% (`2.4 MB` \u2192 `979 KB`) using `-Osize`, `-dead_strip`, and stripped release symbols (`Scanit.app` is now `~2.8 MB`).",
-  "changelog": "- Cut Scanit's binary size by ~60% (`2.4 MB` \u2192 `979 KB`) using `-Osize`, `-dead_strip`, and stripped release symbols (`Scanit.app` is now `~2.8 MB`).\n- Hardened the Ed25519 updater against rollback/version-mismatch replay attacks and non-HTTPS redirects.\n- Lazy-initialized update networking so idle memory stays lower when not checking for updates."
+  "notes": "Lazy-initialized CoreImage GPU `CIContext` (with intermediate caching disabled) to reduce idle launch memory.",
+  "changelog": "- Lazy-initialized CoreImage GPU `CIContext` (with intermediate caching disabled) to reduce idle launch memory.\n- Added zero-copy fast path for unmodified Original pages, downsampled 320 px sidebar thumbnails, and leaner undo snapshots that release memory immediately after Save & Clear."
 }
