@@ -1,10 +1,10 @@
 {
-  "version": "0.1.7",
-  "build": 34,
-  "downloadURL": "https://github.com/jonathansnow/appit-releases/releases/download/scanit-v0.1.7/Scanit-0.1.7.zip",
-  "ed25519Signature": "CAci24pTyVQwSF5kkQBqtjF/NAy4R8mF022NznJxYRKhbU7+QkA3vIvcb1zOND6ev/wsyKxUodfRM24KWYFPDg==",
-  "sha256": "2211bb95a85c3874274893c11977bc32d5021072734655bdb4cf76925805766d",
+  "version": "0.1.8",
+  "build": 57,
+  "downloadURL": "https://github.com/jonathansnow/appit-releases/releases/download/scanit-v0.1.8/Scanit-0.1.8.zip",
+  "ed25519Signature": "3YmktZj3LmTtxwx8+yrIq5Y2RW6yBqz4ukifSiMR/ClMwtXZ6Zm3ZySyycFsisl1HbZbR/BVjarUftZfKlEXAA==",
+  "sha256": "eadcedd2c8c89e6e8323418d291d67210f6a0e7bc6c14c44a6e324b0a1162f70",
   "minMacOS": "26.0",
-  "notes": "Lazy-initialized CoreImage GPU `CIContext` (with intermediate caching disabled) to reduce idle launch memory.",
-  "changelog": "- Lazy-initialized CoreImage GPU `CIContext` (with intermediate caching disabled) to reduce idle launch memory.\n- Added zero-copy fast path for unmodified Original pages, downsampled 320 px sidebar thumbnails, and leaner undo snapshots that release memory immediately after Save & Clear."
+  "notes": "Added native zoom & pan on the scan preview (trackpad pinch-to-zoom, double-click Fit \u2194 250%, two-finger/click-drag pan, `\u2318+`/`\u2318\u2212`/`\u23180`, and quiet zoom controls in the floating bar).",
+  "changelog": "- Added native zoom & pan on the scan preview (trackpad pinch-to-zoom, double-click Fit \u2194 250%, two-finger/click-drag pan, `\u2318+`/`\u2318\u2212`/`\u23180`, and quiet zoom controls in the floating bar).\n- Added optional background USB button watcher (`scanit-watcher`, ~2.4 MB only while ES-50 is plugged in, `0 MB` unplugged) that cold-launches Scanit and immediately starts scanning when you press the physical ES-50 button (Settings \u2192 Scanning \u2192 System).\n- Eliminated 4\u00d7/sec idle USB interrupt thread wakeups (`0` idle wakeups/sec when ES-50 is connected).\n- Retained compressed ES-50 JPEG bytes for zero-reencode PDF export and much lower memory on edited pages and Undo stacks.\n- Moved PDF export off the main thread with per-page memory draining and cached CoreText fonts so saving large stacks never blocks the UI.\n- Isolated USB diagnostic log updates from the main Review window, cached USB `CAPA` per session, throttled scan progress updates, and ran blank-page detection on 320 px thumbnails.\n- Dropped `PDFKit` framework dependency in favor of native CoreGraphics `CGPDFDocument`, cached SmartNamer formatters/date detection, and deferred startup update check by 3s.\n- Added privacy-safe local file logging (`~/Library/Logs/Appit/Scanit/scanit.log`) and one-click Diagnostics export in Settings \u2192 Hardware."
 }
